@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ajay Meena · Rajasthan Land Listings</title>
+<meta name="description" content="Agriculture, industrial, residential and farmhouse land for sale across Rajasthan. Area in bigha and hectare, price per bigha, and location on the map.">
+<link rel="stylesheet" href="assets/style.css">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<link rel="preconnect" href="https://unpkg.com">
+</head>
+<body>
+<a class="skip" href="#listings">Skip to listings</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="./" aria-label="Ajay Meena home">
+      <span class="mark" aria-hidden="true">AM</span>
+      <span class="brand-text">
+        <strong>Ajay Meena</strong>
+        <small>Land &amp; property · Rajasthan</small>
+      </span>
+    </a>
+    <nav class="nav" aria-label="Sections">
+      <a href="#listings">Listings</a>
+      <a href="#districts">Districts</a>
+      <a href="#about">About the data</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="wrap">
+      <h1>Rajasthan land, listed clearly.</h1>
+      <p class="lede">Agriculture, industrial and residential land across <span id="heroDistricts">16</span> districts. Every listing shows the area in bigha and hectare, the price per bigha, and where it is on the map.</p>
+      <div class="searchbar" role="search">
+        <svg viewBox="0 0 24 24" aria-hidden="true" class="ico"><path d="M10 4a6 6 0 1 0 3.5 10.9l4.3 4.3 1.4-1.4-4.3-4.3A6 6 0 0 0 10 4Zm0 2a4 4 0 1 1 0 8 4 4 0 0 1 0-8Z"/></svg>
+        <input id="q" type="search" placeholder="Search village, tehsil, district or feature" aria-label="Search listings" autocomplete="off">
+        <button id="qClear" class="ghost-btn" type="button" hidden>Clear</button>
+      </div>
+      <dl class="stats" id="stats">
+        <div><dt>Listings</dt><dd id="statTotal">…</dd></div>
+        <div><dt>Districts</dt><dd id="statDistricts">…</dd></div>
+        <div><dt>Median rate</dt><dd id="statMedian">…</dd></div>
+        <div><dt>Updated</dt><dd id="statUpdated">…</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="filters-wrap" id="listings">
+    <div class="wrap">
+      <form class="filters" id="filters" autocomplete="off">
+        <div class="field">
+          <label for="fDistrict">District</label>
+          <select id="fDistrict"><option value="all">All districts</option></select>
+        </div>
+        <div class="field">
+          <label for="fTehsil">Tehsil</label>
+          <select id="fTehsil"><option value="all">All tehsils</option></select>
+        </div>
+        <div class="field">
+          <label for="fType">Land type</label>
+          <select id="fType"><option value="all">All types</option></select>
+        </div>
+        <div class="field">
+          <label for="fSeller">Listed by</label>
+          <select id="fSeller">
+            <option value="all">Anyone</option>
+            <option value="land_owner">Land owner</option>
+            <option value="broker">Broker</option>
+            <option value="builder">Builder</option>
+            <option value="related_person">Family / related</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="fArea">Area (bigha)</label>
+          <div class="range">
+            <input id="fAreaMin" type="number" min="0" step="0.5" placeholder="Min" aria-label="Minimum area in bigha">
+            <span>to</span>
+            <input id="fAreaMax" type="number" min="0" step="0.5" placeholder="Max" aria-label="Maximum area in bigha">
+          </div>
+        </div>
+        <div class="field">
+          <label for="fPrice">Price</label>
+          <select id="fPrice">
+            <option value="all">Any price</option>
+            <option value="0-5000000">Under ₹50 L</option>
+            <option value="5000000-20000000">₹50 L to ₹2 Cr</option>
+            <option value="20000000-50000000">₹2 Cr to ₹5 Cr</option>
+            <option value="50000000-100000000">₹5 Cr to ₹10 Cr</option>
+            <option value="100000000-">Above ₹10 Cr</option>
+          </select>
+        </div>
+        <div class="field field-check">
+          <label class="check"><input id="fVerified" type="checkbox"> Clear title only</label>
+          <label class="check"><input id="fPriced" type="checkbox"> Hide "price on request"</label>
+        </div>
+        <div class="field field-actions">
+          <button class="btn" type="button" id="resetBtn">Reset filters</button>
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <section class="results wrap" aria-live="polite">
+    <div class="results-head">
+      <div>
+        <h2 id="resultsTitle">All listings</h2>
+        <p class="muted" id="resultsSub">Loading listings…</p>
+      </div>
+      <div class="results-tools">
+        <div class="segmented" role="tablist" aria-label="View">
+          <button role="tab" data-view="cards" class="active" aria-selected="true">Cards</button>
+          <button role="tab" data-view="table" aria-selected="false">Table</button>
+          <button role="tab" data-view="map" aria-selected="false">Map</button>
+        </div>
+        <label class="sort">
+          <span>Sort</span>
+          <select id="sortBy">
+            <option value="rate_asc">Rate: low to high</option>
+            <option value="rate_desc">Rate: high to low</option>
+            <option value="price_asc">Price: low to high</option>
+            <option value="price_desc">Price: high to low</option>
+            <option value="area_desc">Largest area</option>
+            <option value="area_asc">Smallest area</option>
+            <option value="newest">Newest</option>
+          </select>
+        </label>
+      </div>
+    </div>
+
+    <div id="cardsView" class="view"><div class="cards" id="cards"></div></div>
+    <div id="tableView" class="view" hidden>
+      <div class="table-scroll"><table class="listings-table" id="table"></table></div>
+    </div>
+    <div id="mapView" class="view" hidden>
+      <div class="map-shell">
+        <div id="map" class="map"></div>
+        <div class="map-legend" id="mapLegend"></div>
+      </div>
+    </div>
+
+    <div class="empty" id="empty" hidden>
+      <div class="empty-mark" aria-hidden="true">⌕</div>
+      <h3>No listings match these filters</h3>
+      <p>Try a wider area, another district, or clear the filters to see everything.</p>
+      <button class="btn" type="button" id="emptyReset">Clear filters</button>
+    </div>
+  </section>
+
+  <section class="districts wrap" id="districts">
+    <h2>Browse by district</h2>
+    <p class="muted">Each district has its own data file, so new districts can be added without rebuilding the site.</p>
+    <div class="district-grid" id="districtGrid"></div>
+  </section>
+
+  <section class="about wrap" id="about">
+    <h2>About the data</h2>
+    <div class="about-grid">
+      <div>
+        <h3>How to read the numbers</h3>
+        <p>Area is shown in <strong>bigha</strong> and <strong>hectare</strong>. One bigha is taken as <strong>2,529 sq m</strong> (0.2529 hectare), the local bigha used across most of Rajasthan.</p>
+        <p>The <strong>rate per bigha</strong> is the asking price divided by the area. It is the fastest way to compare two parcels of different sizes.</p>
+      </div>
+      <div>
+        <h3>What "rate to confirm" means</h3>
+        <p>Some seller entries carry a price that does not match the land size, for example a very large parcel with a very small amount. Those listings are kept for completeness but marked <em>rate to confirm</em>, and left out of the median rate.</p>
+      </div>
+      <div>
+        <h3>What is checked</h3>
+        <p>Type, area, price, seller role and location come from the seller. Titles, boundaries, road access and land use should be checked in the revenue records and with the local patwari before any payment.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <div>
+      <strong>Ajay Meena</strong>
+      <p class="muted">Land and property listings, Rajasthan.</p>
+    </div>
+    <p class="muted small">Prices are seller asking prices, not valuations. Map tiles © OpenStreetMap contributors.</p>
+  </div>
+</footer>
+
+<div class="modal" id="modal" hidden>
+  <div class="modal-backdrop" data-close></div>
+  <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="mTitle">
+    <button class="modal-close" type="button" aria-label="Close" data-close>×</button>
+    <div id="modalBody"></div>
+  </div>
+</div>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,71 @@
+{
+ "district": "Bundi",
+ "district_hi": "बूँदी",
+ "listings": [
+  {
+   "code": "PID-6699",
+   "title": "350 Bigha Agriculture Land in indragarha, bundi",
+   "type": "Agriculture Land",
+   "district": "Bundi",
+   "district_hi": "बूँदी",
+   "city": "Barakhada",
+   "city_hi": "बड़ाखेड़ा",
+   "tehsil": "Indragarh",
+   "tehsil_hi": "ईन्द्रगढ़",
+   "area_bigha": 350.0,
+   "area_hectare": 88.526,
+   "area_sqm": 885258.5,
+   "area_input": "350 Bigha",
+   "unit": "Bigha",
+   "price": 210000000.0,
+   "price_per_bigha_lakh": 6.0,
+   "road": "32",
+   "seller": "builder",
+   "verified": true,
+   "trending": false,
+   "features": [
+    "Borewell",
+    "Electricity Connection",
+    "General Category"
+   ],
+   "lat": 25.4305,
+   "lon": 75.6499,
+   "listed": "2026-12-24",
+   "desc": "",
+   "flags": []
+  },
+  {
+   "code": "PID-1047",
+   "title": "400 Bigha Agriculture Land in indragarha, bundi",
+   "type": "Agriculture Land",
+   "district": "Bundi",
+   "district_hi": "बूँदी",
+   "city": "Barakhada",
+   "city_hi": "बड़ाखेड़ा",
+   "tehsil": "Indragarh",
+   "tehsil_hi": "ईन्द्रगढ़",
+   "area_bigha": 400.0,
+   "area_hectare": 101.172,
+   "area_sqm": 1011724.0,
+   "area_input": "400 Bigha",
+   "unit": "Bigha",
+   "price": 240000000.0,
+   "price_per_bigha_lakh": 6.0,
+   "road": "30",
+   "seller": "builder",
+   "verified": true,
+   "trending": false,
+   "features": [
+    "Road Connectivity",
+    "Borewell",
+    "Electricity Connection",
+    "General Category"
+   ],
+   "lat": 25.4305,
+   "lon": 75.6499,
+   "listed": "2026-12-23",
+   "desc": "",
+   "flags": []
+  }
+ ]
+}

@@ -1,0 +1,71 @@
+{
+ "district": "Pali",
+ "district_hi": "पाली",
+ "listings": [
+  {
+   "code": "PID-9707",
+   "title": "9 Bigha and 15 Biswa General Agriculture Land",
+   "type": "Agriculture Land",
+   "district": "Pali",
+   "district_hi": "पाली",
+   "city": "Rooganathapura",
+   "city_hi": "Rooganathapura",
+   "tehsil": "Balee",
+   "tehsil_hi": "Balee",
+   "area_bigha": 9.15,
+   "area_hectare": 2.314,
+   "area_sqm": 23143.2,
+   "area_input": "9.15 Bigha",
+   "unit": "Bigha",
+   "price": 18000000.0,
+   "price_per_bigha_lakh": 19.67,
+   "road": "30 ft",
+   "seller": "",
+   "verified": true,
+   "trending": true,
+   "features": [
+    "Clear Title / Verified Jamabandi",
+    "Scenic view"
+   ],
+   "lat": 25.072473199999997,
+   "lon": 73.1101463,
+   "listed": "2026-11-28",
+   "desc": "Scenic view of Kumbhleshwar ji and Jawai hills Adjacent To Gauchar Land Suitable for luxury resorts , boutique hotels and wildlife retreats",
+   "flags": []
+  },
+  {
+   "code": "PID-5247",
+   "title": "10 Bigha Land for Sale in chaupada, sojat",
+   "type": "Agriculture Land",
+   "district": "Pali",
+   "district_hi": "पाली",
+   "city": "Chopra",
+   "city_hi": "CHOPRA",
+   "tehsil": "Sojat",
+   "tehsil_hi": "SOJAT",
+   "area_bigha": 10.0,
+   "area_hectare": 2.529,
+   "area_sqm": 25293.1,
+   "area_input": "10 Bigha",
+   "unit": "Bigha",
+   "price": 20000000.0,
+   "price_per_bigha_lakh": 20.0,
+   "road": "90",
+   "seller": "land_owner",
+   "verified": true,
+   "trending": false,
+   "features": [
+    "Road Connectivity",
+    "Batwara / Takseem Done",
+    "Electricity Connection",
+    "General Category",
+    "Clear Title / Verified"
+   ],
+   "lat": 26.070963,
+   "lon": 73.414436,
+   "listed": "2026-12-15",
+   "desc": "आबादी से सटी",
+   "flags": []
+  }
+ ]
+}

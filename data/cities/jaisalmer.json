@@ -1,0 +1,74 @@
+{
+ "district": "Jaisalmer",
+ "district_hi": "जैसलमेर",
+ "listings": [
+  {
+   "code": "PID-1703",
+   "title": "216 Bigha Agriculture Land in pokarana, jaisalamer",
+   "type": "Agriculture Land",
+   "district": "Jaisalmer",
+   "district_hi": "जैसलमेर",
+   "city": "Bhainsa",
+   "city_hi": "भैसङा",
+   "tehsil": "Pokhran",
+   "tehsil_hi": "पोकरण",
+   "area_bigha": 216.0,
+   "area_hectare": 54.633,
+   "area_sqm": 546331.0,
+   "area_input": "216 Bigha",
+   "unit": "Bigha",
+   "price": 43200000.0,
+   "price_per_bigha_lakh": 2.0,
+   "road": "60 ft",
+   "seller": "builder",
+   "verified": true,
+   "trending": false,
+   "features": [
+    "Clear Title / Verified",
+    "wire fencing",
+    "Borewell / Water Supply"
+   ],
+   "lat": 26.9157,
+   "lon": 70.9083,
+   "listed": "2026-12-23",
+   "desc": "",
+   "flags": [
+    "rate_suspect"
+   ]
+  },
+  {
+   "code": "PID-3661",
+   "title": "2200 Bigha Agriculture Land in pokarana, jaisalamer",
+   "type": "Agriculture Land",
+   "district": "Jaisalmer",
+   "district_hi": "जैसलमेर",
+   "city": "Bhainsa",
+   "city_hi": "भैसङा",
+   "tehsil": "Pokhran",
+   "tehsil_hi": "पोकरण",
+   "area_bigha": 2200.0,
+   "area_hectare": 556.448,
+   "area_sqm": 5564482.0,
+   "area_input": "2200 Bigha",
+   "unit": "Bigha",
+   "price": 550000000.0,
+   "price_per_bigha_lakh": 2.5,
+   "road": "60 ft",
+   "seller": "builder",
+   "verified": true,
+   "trending": false,
+   "features": [
+    "Road Connectivity",
+    "Batwara / Takseem Done",
+    "General Category"
+   ],
+   "lat": 26.9157,
+   "lon": 70.9083,
+   "listed": "2026-12-23",
+   "desc": "",
+   "flags": [
+    "rate_suspect"
+   ]
+  }
+ ]
+}

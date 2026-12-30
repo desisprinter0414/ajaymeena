@@ -1,0 +1,37 @@
+{
+ "district": "Kota",
+ "district_hi": "कोटा",
+ "listings": [
+  {
+   "code": "PID-8193",
+   "title": "350 Bigha Agriculture Land in digoda, kota",
+   "type": "Agriculture Land",
+   "district": "Kota",
+   "district_hi": "कोटा",
+   "city": "Karadiya",
+   "city_hi": "कराडिया",
+   "tehsil": "Digod",
+   "tehsil_hi": "दिगोद",
+   "area_bigha": 350.0,
+   "area_hectare": 88.526,
+   "area_sqm": 885258.5,
+   "area_input": "350 Bigha",
+   "unit": "Bigha",
+   "price": 180000000.0,
+   "price_per_bigha_lakh": 5.14,
+   "road": "32",
+   "seller": "builder",
+   "verified": true,
+   "trending": false,
+   "features": [
+    "Road Connectivity",
+    "General Category"
+   ],
+   "lat": 25.2138,
+   "lon": 75.8648,
+   "listed": "2026-12-24",
+   "desc": "",
+   "flags": []
+  }
+ ]
+}

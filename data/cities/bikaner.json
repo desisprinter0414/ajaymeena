@@ -1,0 +1,38 @@
+{
+ "district": "Bikaner",
+ "district_hi": "बीकानेर",
+ "listings": [
+  {
+   "code": "PID-8412",
+   "title": "600 Bigha Agriculture Land in pugala, bikaner",
+   "type": "Agriculture Land",
+   "district": "Bikaner",
+   "district_hi": "बीकानेर",
+   "city": "Bhanwatavala",
+   "city_hi": "भणावतावाला",
+   "tehsil": "Pugal",
+   "tehsil_hi": "पूगल",
+   "area_bigha": 600.0,
+   "area_hectare": 151.759,
+   "area_sqm": 1517586.0,
+   "area_input": "600 Bigha",
+   "unit": "Bigha",
+   "price": 180000000.0,
+   "price_per_bigha_lakh": 3.0,
+   "road": "32",
+   "seller": "builder",
+   "verified": true,
+   "trending": false,
+   "features": [
+    "General Category"
+   ],
+   "lat": 28.0229,
+   "lon": 73.3119,
+   "listed": "2026-12-24",
+   "desc": "",
+   "flags": [
+    "rate_suspect"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,107 @@
+{
+ "district": "Tonk",
+ "district_hi": "टोंक",
+ "listings": [
+  {
+   "code": "PID-9855",
+   "title": "82 Bigha Land, Nayagaon, Jatan",
+   "type": "Agriculture Land",
+   "district": "Tonk",
+   "district_hi": "टोंक",
+   "city": "Aleegadh",
+   "city_hi": "Aleegadh",
+   "tehsil": "Aleegadh",
+   "tehsil_hi": "Aleegadh",
+   "area_bigha": 82.0,
+   "area_hectare": 20.74,
+   "area_sqm": 207403.4,
+   "area_input": "82 Bigha",
+   "unit": "Bigha",
+   "price": 400000.0,
+   "price_per_bigha_lakh": 0.05,
+   "road": "",
+   "seller": "",
+   "verified": true,
+   "trending": false,
+   "features": [
+    "Clear Title / Verified Jamabandi"
+   ],
+   "lat": 26.2851111,
+   "lon": 75.2927778,
+   "listed": "2026-11-23",
+   "desc": "1 room Constructed 2 ponds constructed",
+   "flags": [
+    "rate_suspect"
+   ]
+  },
+  {
+   "code": "PID-2472",
+   "title": "18 Bigha General Land on Main road Hanutiy Jaipur, tonka Road",
+   "type": "Agriculture Land",
+   "district": "Tonk",
+   "district_hi": "टोंक",
+   "city": "Hanotiya Bujurg",
+   "city_hi": "हनोतिया बुजुर्ग",
+   "tehsil": "Niwai",
+   "tehsil_hi": "निवाई",
+   "area_bigha": 9.4,
+   "area_hectare": 2.377,
+   "area_sqm": 23775.0,
+   "area_input": "2.3775 Hectare",
+   "unit": "Hectare",
+   "price": 490000.0,
+   "price_per_bigha_lakh": 0.52,
+   "road": "",
+   "seller": "broker",
+   "verified": true,
+   "trending": false,
+   "features": [
+    "Road Connectivity",
+    "Wire Fencing",
+    "Batwara / Takseem Done"
+   ],
+   "lat": 26.50518,
+   "lon": 75.87438,
+   "listed": "2026-12-24",
+   "desc": "",
+   "flags": [
+    "rate_suspect"
+   ]
+  },
+  {
+   "code": "PID-3726",
+   "title": "1.5 Bigha Land for Sale in DEOLI, TONK",
+   "type": "Agriculture Land",
+   "district": "Tonk",
+   "district_hi": "टोंक",
+   "city": "Gopipura",
+   "city_hi": "GOPIPURA",
+   "tehsil": "Deoli",
+   "tehsil_hi": "DEOLI",
+   "area_bigha": 1.5,
+   "area_hectare": 0.379,
+   "area_sqm": 3794.0,
+   "area_input": "1.5 Bigha",
+   "unit": "Bigha",
+   "price": 20000000.0,
+   "price_per_bigha_lakh": 133.33,
+   "road": "on Highway",
+   "seller": "land_owner",
+   "verified": true,
+   "trending": false,
+   "features": [
+    "Road Connectivity",
+    "Boundary Wall",
+    "Electricity Connection",
+    "SC Category",
+    "Borewell",
+    "Highway Touch"
+   ],
+   "lat": 25.804743,
+   "lon": 75.437963,
+   "listed": "2026-12-24",
+   "desc": "",
+   "flags": []
+  }
+ ]
+}

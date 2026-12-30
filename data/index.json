@@ -1,0 +1,139 @@
+{
+ "generated": "2026-12-30",
+ "total": 85,
+ "bigha_sqm": 2529.31,
+ "cities": [
+  {
+   "district": "Jaipur",
+   "district_hi": "जयपुर",
+   "count": 41,
+   "center": [
+    26.82977,
+    75.64579
+   ],
+   "price_per_bigha_lakh_median": 147.57,
+   "file": "data/cities/jaipur.json"
+  },
+  {
+   "district": "Alwar",
+   "district_hi": "अलवर",
+   "count": 14,
+   "center": [
+    27.49616,
+    76.62651
+   ],
+   "price_per_bigha_lakh_median": 67.91499999999999,
+   "file": "data/cities/alwar.json"
+  },
+  {
+   "district": "Udaipur",
+   "district_hi": "उदयपुर",
+   "count": 13,
+   "center": [
+    24.66625,
+    73.78776
+   ],
+   "price_per_bigha_lakh_median": 55.0,
+   "file": "data/cities/udaipur.json"
+  },
+  {
+   "district": "Dausa",
+   "district_hi": "दौसा",
+   "count": 3,
+   "center": [
+    26.97428,
+    76.32215
+   ],
+   "price_per_bigha_lakh_median": 70.0,
+   "file": "data/cities/dausa.json"
+  },
+  {
+   "district": "Tonk",
+   "district_hi": "टोंक",
+   "count": 3,
+   "center": [
+    26.19834,
+    75.53504
+   ],
+   "price_per_bigha_lakh_median": 133.33,
+   "file": "data/cities/tonk.json"
+  },
+  {
+   "district": "Bundi",
+   "district_hi": "बूँदी",
+   "count": 2,
+   "center": [
+    25.4305,
+    75.6499
+   ],
+   "price_per_bigha_lakh_median": 6.0,
+   "file": "data/cities/bundi.json"
+  },
+  {
+   "district": "Khairthal-Tijara",
+   "district_hi": "खैरथल तिजारा",
+   "count": 2,
+   "center": [
+    27.80062,
+    76.73288
+   ],
+   "price_per_bigha_lakh_median": 45.0,
+   "file": "data/cities/khairthal-tijara.json"
+  },
+  {
+   "district": "Jaisalmer",
+   "district_hi": "जैसलमेर",
+   "count": 2,
+   "center": [
+    26.9157,
+    70.9083
+   ],
+   "price_per_bigha_lakh_median": null,
+   "file": "data/cities/jaisalmer.json"
+  },
+  {
+   "district": "Pali",
+   "district_hi": "पाली",
+   "count": 2,
+   "center": [
+    25.57172,
+    73.26229
+   ],
+   "price_per_bigha_lakh_median": 19.835,
+   "file": "data/cities/pali.json"
+  },
+  {
+   "district": "Bhilwara",
+   "district_hi": "भीलवाड़ा",
+   "count": 1,
+   "center": [
+    25.3407,
+    74.6313
+   ],
+   "price_per_bigha_lakh_median": 40.0,
+   "file": "data/cities/bhilwara.json"
+  },
+  {
+   "district": "Kota",
+   "district_hi": "कोटा",
+   "count": 1,
+   "center": [
+    25.2138,
+    75.8648
+   ],
+   "price_per_bigha_lakh_median": 5.14,
+   "file": "data/cities/kota.json"
+  },
+  {
+   "district": "Bikaner",
+   "district_hi": "बीकानेर",
+   "count": 1,
+   "center": [
+    28.0229,
+    73.3119
+   ],
+   "price_per_bigha_lakh_median": null,
+   "file": "data/cities/bikaner.json"
+  }
+ ]
+}

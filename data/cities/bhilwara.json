@@ -1,0 +1,36 @@
+{
+ "district": "Bhilwara",
+ "district_hi": "भीलवाड़ा",
+ "listings": [
+  {
+   "code": "PID-8497",
+   "title": "10 Bigha Land for sale in Bhilwara",
+   "type": "Industrial Land",
+   "district": "Bhilwara",
+   "district_hi": "भीलवाड़ा",
+   "city": "Bairan",
+   "city_hi": "बैरां",
+   "tehsil": "Baneda",
+   "tehsil_hi": "बनेड़ा",
+   "area_bigha": 10.0,
+   "area_hectare": 2.529,
+   "area_sqm": 25293.1,
+   "area_input": "10 Bigha",
+   "unit": "Bigha",
+   "price": 40000000.0,
+   "price_per_bigha_lakh": 40.0,
+   "road": "हाईवे",
+   "seller": "land_owner",
+   "verified": true,
+   "trending": false,
+   "features": [
+    "Clear Title / Verified"
+   ],
+   "lat": 25.3407,
+   "lon": 74.6313,
+   "listed": "2026-12-24",
+   "desc": "कोई इंटरेस्ट हो तोबताना",
+   "flags": []
+  }
+ ]
+}
